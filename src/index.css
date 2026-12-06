@@ -1,0 +1,33 @@
+* {
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+ }
+
+:root {
+  --textoEscuro: #4a3a30;
+  --textoSuave: #7d6e63;
+  --cinzaMarrom: #9a8b7e;
+  --campo: #fffcf5;
+  --bordaCampo: #e6dccd;
+  --marromCirculo: #e5d9c7;
+  --linhaPainel: #dccfbb;
+}
+
+ body {
+  margin: 0;
+  background-color: var(--marromClaro);
+}
+
+.container_main {
+  display: grid;
+  grid-template-columns: minmax(0, 510px) minmax(0, 558px);
+  column-gap: 130px;
+  justify-content: center; /* centraliza as colunas */
+  width: 100%;
+  padding: 56px 0;
+}
+
+#root {
+  width: 100%;
+}
